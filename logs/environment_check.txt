@@ -1,0 +1,4 @@
+Available: Python 3.13, PyTorch 2.10.0 CPU, NumPy.
+Missing: mujoco, gymnasium, stable_baselines3, lerobot, pyarrow.
+pip install could not locate mujoco; curl pypi.org: Could not resolve host.
+No real environment rollout or training was performed.

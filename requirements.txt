@@ -1,0 +1,7 @@
+mujoco>=3.3,<4
+gymnasium>=1.0,<1.3
+stable-baselines3>=2.6,<3
+lerobot>=0.4,<0.5
+numpy>=1.26,<3
+torch>=2.5
+imageio[ffmpeg]>=2.34

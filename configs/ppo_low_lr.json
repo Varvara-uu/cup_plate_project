@@ -1,0 +1,19 @@
+{
+  "ppo": {
+    "learning_rate": 0.00015,
+    "n_steps": 1024,
+    "batch_size": 128,
+    "gamma": 0.99,
+    "ent_coef": 0.005
+  },
+  "stages": [
+    {
+      "start": "final",
+      "steps": 150000
+    },
+    {
+      "start": "full",
+      "steps": 600000
+    }
+  ]
+}

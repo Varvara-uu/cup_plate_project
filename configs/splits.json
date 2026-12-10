@@ -1,0 +1,26 @@
+{
+  "rl_train_seed": 101,
+  "bc_train_seed": 101,
+  "base_train_attempt_seeds": [
+    1000,
+    1499
+  ],
+  "aug_train_attempt_seeds": [
+    3000,
+    3499
+  ],
+  "validation_data_attempt_seeds": [
+    10000,
+    10099
+  ],
+  "selection_eval_seeds": [
+    50000,
+    50049
+  ],
+  "test_eval_seeds": [
+    90000,
+    90049
+  ],
+  "technical_smoke_seed": 99000,
+  "note": "Independent implementation uses seed+i explicitly. PPO reset RNG starts from training seed; no evaluation seeds are passed to train."
+}

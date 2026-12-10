@@ -1,0 +1,16 @@
+test_checksum (test_offline.Tests.test_checksum) ... ok
+test_nested_episode_subset (test_offline.Tests.test_nested_episode_subset) ... ok
+test_recipe_single_factor (test_offline.Tests.test_recipe_single_factor) ... ok
+test_scene_and_seed_splits (test_offline.Tests.test_scene_and_seed_splits) ... ok
+test_torchscript_contract (test_offline.Tests.test_torchscript_contract) ... /opt/pyvenv/lib/python3.13/site-packages/torch/jit/_script.py:1480: DeprecationWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/opt/pyvenv/lib/python3.13/site-packages/torch/jit/_serialization.py:176: DeprecationWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.277s
+
+OK
+
+Additional isolated smoke: BC CLI one synthetic epoch, checkpoint and metadata generated; PASS. Temporary fixtures and weights deleted. Not a project result.

@@ -1,0 +1,46 @@
+{
+  "base": {},
+  "color": {
+    "geom": {
+      "table_top": {
+        "rgba": [
+          0.38,
+          0.6,
+          0.55,
+          1
+        ]
+      }
+    }
+  },
+  "friction": {
+    "geom": {
+      "table_top": {
+        "friction": [
+          0.55,
+          0.012,
+          0.002
+        ]
+      }
+    }
+  },
+  "light": {
+    "light": {
+      "key_light": {
+        "diffuse": [
+          0.55,
+          0.65,
+          0.75
+        ]
+      }
+    }
+  },
+  "camera": {
+    "camera": {
+      "overview": {
+        "fovy": [
+          57
+        ]
+      }
+    }
+  }
+}
